@@ -100,7 +100,7 @@ futbol-app/
 
 ## Cómo usé IA
 
-Codigo inicial de API, y frontend,  generado con asistente IA, a partir de consultas de proyecto, de Base de Datos. Se reviso a partir de consultas de proyecto de base de datos, se reviso, corrio contra mi base, y se verificaron los resultados con test de integracion 
+Codigo inicial de API, y frontend,  generado con asistente IA (README tambien), a partir de consultas de proyecto, de Base de Datos. Se reviso a partir de consultas de proyecto de base de datos, se reviso, corrio contra mi base, y se verificaron los resultados con test de integracion
 
 ## Autor
 
