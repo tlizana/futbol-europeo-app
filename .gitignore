@@ -1,0 +1,16 @@
+# Python
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Variables de entorno con contraseñas
+.env
+
+# Frontend
+node_modules/
+dist/
+
+# Editores
+.vscode/
+.idea/
