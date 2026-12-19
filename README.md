@@ -96,20 +96,12 @@ futbol-app/
 └── docs/capturas/
 ```
 
-## Problemas comunes
 
-- **`UnicodeDecodeError` al iniciar la API en Windows:** casi siempre es una contraseña incorrecta en `.env`. PostgreSQL responde con un mensaje de error en español y psycopg2 no logra leerlo.
-- **La página dice que no se pudo conectar con la API:** revisa que `uvicorn` esté corriendo en la otra terminal.
-- **`venv\Scripts\activate` no se ejecuta en PowerShell:** corre `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` una vez.
 
 ## Cómo usé IA
 
-[Completa esta sección con lo que realmente hiciste. Por ejemplo: "El código inicial de la API y del frontend lo generé con un asistente de IA (Claude) a partir de mis consultas del proyecto de Bases de Datos. Lo revisé, lo corrí contra mi base, verifiqué los resultados con los tests de integración y luego agregué yo [el cambio que hagas]".]
-
-## Próximos pasos
-
-- Preguntas en lenguaje natural convertidas a SQL con un modelo de lenguaje, ejecutadas con un usuario de solo lectura.
+Codigo inicial de API, y frontend,  generado con asistente IA, a partir de consultas de proyecto, de Base de Datos. Se reviso a partir de consultas de proyecto de base de datos, se reviso, corrio contra mi base, y se verificaron los resultados con test de integracion 
 
 ## Autor
 
-Tomás [Apellido], estudiante de Ingeniería Civil en Computación, Universidad de Chile.
+Tomás Lizana, estudiante de Ingeniería Civil en Computación, Universidad de Chile.
